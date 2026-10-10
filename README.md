@@ -1,4 +1,7 @@
 # LBH Protocol Specification
+
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
+<!-- Additional-Terms: MESENTERY-1.0 -->
 ## Lenguaje Binario HormigasAIS — Especificación técnica formal y auditable
 
 <p align="center">
