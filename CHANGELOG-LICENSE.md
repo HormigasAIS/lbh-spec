@@ -4,7 +4,7 @@
 - Specification documents (v2.0 onward): CC BY 4.0 -> CC BY-NC-ND 4.0.
 - MESENTERY terms reorganized as a separate governance and attribution layer (Part B).
 - SDKs (MPL-2.0) and commercial agreements documented as separate layers (Part C).
-- Names corrected to "Hernández Quiñonez".
+- Names corrected to include accents: Cristhiam Leonardo Hernández Quiñonez (CLHQ).
 - Previous text archived in LICENSE-v1.0.md.
 
 ## v1.0 - 2026
