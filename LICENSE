@@ -1,38 +1,44 @@
-SPDX-License-Identifier: CC-BY-4.0
-Additional-Terms: MESENTERY-1.0
-See also: https://creativecommons.org/licenses/by/4.0/
+SPDX-License-Identifier: CC-BY-NC-ND-4.0 AND LicenseRef-MESENTERY-2.0
 
-MESENTERY LICENSE v1.0
+MESENTERY LICENSE v2.0
 HormigasAIS Sovereign Specification License
-Copyright (c) 2026 Cristhiam Leonardo Hernández Quiñonez
-Organization: HormigasAIS
+Effective: 2026-11-28
+Copyright (c) 2026 Cristhiam Leonardo Hernández Quiñonez (CLHQ)
+Organization: HormigasAIS - El Salvador
 
-1. LEGAL BASE
-This work is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).
-To view a copy of this license, visit: https://creativecommons.org/licenses/by/4.0/
+PART A - SPECIFICATION DOCUMENTS
+The LBH (Lenguaje Binario HormigasAIS) specification documents in this repository,
+from version v2.0 of this license onward, are licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+license (CC BY-NC-ND 4.0).
+Full text: https://creativecommons.org/licenses/by-nc-nd/4.0/
+This license is used as published by Creative Commons, without modification.
 
-2. MANDATORY ATTRIBUTION (MESENTERY Clause)
-Pursuant to the "Attribution" section of CC BY 4.0, any distribution or derivative work must 
-prominently credit the original authorship as follows:
-- Protocol Name: LBH (Lenguaje Binario HormigasAIS)
-- Founder: Cristhiam Leonardo Hernández Quiñonez
-- Reference: DOI 10.5281/zenodo.17767205
+PART B - GOVERNANCE AND ATTRIBUTION (MESENTERY)
+These conditions are separate from Part A and do not modify the CC license.
+1. Attribution string to use when citing:
+   LBH Protocol - Author: Cristhiam Leonardo Hernández Quiñonez (CLHQ) - HormigasAIS
+   Reference repository: https://github.com/HormigasAIS/lbh-spec
+   Archival reference: DOI 10.5281/zenodo.17767205
+2. The names "HormigasAIS", "LBH" and "MESENTERY" identify the official
+   protocol and its author. No party may present an unauthorized implementation
+   as an official HormigasAIS standard.
+3. MESENTERY denotes the connective architectural philosophy of HormigasAIS:
+   connecting distributed edge nodes without centralized domination.
 
-3. SOVEREIGNTY PRINCIPLE
-The LBH protocol is architected for distributed edge sovereignty. Users are encouraged to 
-maintain the decentralized nature of the implementation. No party shall claim exclusive 
-centralized ownership of the LBH specification itself.
+PART C - SOFTWARE AND COMMERCIAL USE
+1. Reference SDKs (lbh-sdk, lbh-sdk-js) are licensed under MPL-2.0 in their
+   own repositories. This license does not change them.
+2. Commercial deployment, production integration, licensing arrangements or
+   partnerships involving the specification, adapters or runtime engines
+   require a separate written agreement with the author.
 
-4. ETHICAL INTENT STATEMENT (Non-Binding)
-The author strongly discourages the use of this specification for:
-- Intentional harm to civilian populations.
-- Surveillance systems designed to violate fundamental human rights.
-- Development of covert weaponized autonomous systems.
-This clause expresses the ethical philosophy of the HormigasAIS community and the 
-"Mesentery" connective framework.
+PART D - PRIOR VERSIONS
+Copies of the specification obtained under MESENTERY License v1.0
+(CC BY 4.0 with additional terms) keep the terms under which they were
+received. See LICENSE-v1.0.md and CHANGELOG-LICENSE.md.
 
-5. PHILOSOPHICAL DEFINITION
-The name “MESENTERY” represents the structural connective philosophy of HormigasAIS: 
-A living system that connects, nourishes, and sustains distributed nodes without domination.
-
-© 2026 HormigasAIS — El Salvador.
+ETHICAL INTENT STATEMENT (non-binding)
+The author opposes the use of the LBH architecture for harm to civilian
+populations, mass surveillance violating fundamental human rights, or covert
+weaponized autonomous systems.

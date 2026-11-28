@@ -1,7 +1,7 @@
 # LBH Protocol Specification
 
-<!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Additional-Terms: MESENTERY-1.0 -->
+<!-- SPDX-License-Identifier: CC-BY-NC-ND-4.0 AND LicenseRef-MESENTERY-2.0 -->
+<!-- Governance-Terms: MESENTERY-2.0 -->
 ## Lenguaje Binario HormigasAIS — Especificación técnica formal y auditable
 
 <p align="center">
@@ -100,13 +100,13 @@ Protocolo: lbh.human
 
 ## License
 
-This specification is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).
+From license v2.0 (2026-11-28), this specification is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International license (CC BY-NC-ND 4.0). Earlier versions remain under their original terms (see LICENSE-v1.0.md).
 
-In addition, attribution requirements and philosophical principles specific to the LBH protocol are defined in the MESENTERY License v1.0.
+In addition, attribution requirements and philosophical principles specific to the LBH protocol are defined in the MESENTERY License v2.0 (see LICENSE and CHANGELOG-LICENSE.md).
 
-You may:
+You may (under CC BY-NC-ND 4.0, non-commercial, unmodified, with attribution):
 - Share — copy and redistribute the material in any medium or format.
-- Adapt — remix, transform, and build upon the material for any purpose, including commercial use.
+- Not permitted under v2.0: commercial use (NonCommercial) and distributing modified versions (NoDerivatives). For commercial use, see Part C of the LICENSE file.
 
 Under the following condition:
 - Attribution — You must give appropriate credit to the original authorship, reference the LBH protocol name, and include the DOI when applicable.
