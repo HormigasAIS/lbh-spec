@@ -1,8 +1,8 @@
-# LBH Governance — Especificación v1.0
+# LBH Governance — Especificación v1.0 (Alineación MESENTERY v2.0)
 **Protocolo:** Lenguaje Binario HormigasAIS (LBH)
 **Autoridad de Ejecución:** Cristhiam Leonardo Hernández Quiñonez (LBH-MASTER)
 **Estado:** Activo - Edge Sovereignty
-**Fecha:** 2026-02-22
+**Fecha:** 2026-02-22 *(Marco documental alineado: 2026-11-28)*
 
 ---
 
@@ -46,3 +46,9 @@ Ningún cambio realizado en el repositorio de GitHub tiene efecto sobre la ejecu
 La gobernanza de HormigasAIS está orientada a la protección de la soberanía de datos y la automatización resiliente en entornos críticos (Air City El Salvador). 
 
 © 2026 HormigasAIS — Cristhiam Leonardo Hernández Quiñonez
+
+---
+
+## 7. Alineación de Licencia y Gobernanza (2026-11-28)
+- **Documentación y especificación:** Regidas por **MESENTERY License v2.0 + CC BY-NC-ND 4.0** (ver `LICENSE` y `CHANGELOG-LICENSE.md`).
+- **SDKs de referencia:** Mantienen su propio esquema bajo **MPL-2.0** en sus respectivos repositorios (`lbh-sdk`, `lbh-sdk-js`).

@@ -31,7 +31,7 @@ LBH (Lenguaje Binario HormigasAIS) es un protocolo de comunicación diseñado pa
 | WIRE_FORMAT.md | Formato de mensaje, firma y validación | v1.0 |
 | CONSENSUS.md | Consenso BLE físico + Raft lógico | v1.0 |
 | CRYPTO.md | AES-256-GCM + HMAC-SHA256 | v1.0 |
-| GOVERNANCE.md | Contratos LBH y gobernanza soberana | v1.0 |
+| GOVERNANCE.md | Contratos LBH y gobernanza soberana (alineado 2026-11-28) | v1.0 / v2.0-doc |
 | VERIFICATION.md | Guía de auditoría externa | v1.0 |
 
 ---
